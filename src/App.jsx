@@ -126,7 +126,7 @@ const startExperience = () => {
 
     const message =
       `அன்பிற்கினிய ${personName} அவர்களுக்கு. ` +
-      `கம்பீரவாசகம் குழுமத்தின் சார்பாக, ` +
+      `சுயம்பு கல்வி மையத்தின் சார்பாக, ` +
       `சுதந்திர தின நல்வாழ்த்துக்கள். ` +
       `வந்தே மாதரம். ஜெய் ஹிந்த்.`;
 
@@ -527,7 +527,7 @@ const startExperience = () => {
     async () => {
       const shareText =
         `${name} அவர்களுக்கு ` +
-        `கம்பீரவாசகம் குழுமத்தின் ` +
+        `சுயம்பு கல்வி மையத்தின் ` +
         `சுதந்திர தின சிறப்பு வாழ்த்துகள் 🇮🇳`;
 
       if (
@@ -536,7 +536,7 @@ const startExperience = () => {
         try {
           await navigator.share({
             title:
-              "கம்பீரவாசகம் 🇮🇳",
+              "சுயம்பு கல்வி மையம் 🇮🇳",
 
             text: shareText,
 
@@ -633,7 +633,7 @@ const startExperience = () => {
           <div className="introContent">
 
             <p className="centerName">
-              கம்பீரவாசகம்
+              சுயம்பு கல்வி மையம்
             </p>
 
             <div className="goldLine" />
@@ -910,7 +910,7 @@ const startExperience = () => {
 
             <div>
               <strong>
-                கம்பீரவாசகம்
+                சுயம்பு கல்வி மையம்
               </strong>
 
               <small>
@@ -956,7 +956,7 @@ const startExperience = () => {
 
               <img
                 src={poster}
-                alt="கம்பீரவாசகம்"
+                alt="சுயம்பு கல்வி மையம்"
               />
 
               <div className="posterBottomGlow" />
@@ -984,7 +984,7 @@ const startExperience = () => {
               </strong>
 
               <span>
-                கம்பீரவாசகம்
+                சுயம்பு கல்வி மையம்
               </span>
 
             </div>
@@ -1013,7 +1013,7 @@ const startExperience = () => {
               </div>
 
               <p>
-                கம்பீரவாசகம் குழுமத்தின்
+                சுயம்பு கல்வி மையத்தின்
                 சார்பாக
               </p>
 
@@ -1054,22 +1054,20 @@ const startExperience = () => {
                 உங்கள் நண்பர்களுக்கும்
                 பகிருங்கள் ❤️
               </p>
-    <div>
+
               <button
                 className="shareButton"
                 onClick={
                   shareExperience
                 }
               >
-               
                 <span>
                   ↗
                 </span>
 
                 வாழ்த்தைப் பகிருங்கள்
               </button>
-</div>
- <div className="xyronCTA">
+<div className="xyronCTA">
   <p>
     உங்களுக்கும் இதுபோல் ஒரு
     <br />
@@ -1087,7 +1085,6 @@ const startExperience = () => {
   </a>
 </div>
             </div>
-            
           )}
 
         </section>
