@@ -2255,3 +2255,273 @@ button {
       );
   }
 }
+/* =========================================
+   XYRON CTA — ISOLATED RESPONSIVE STYLE
+   ========================================= */
+
+.xyronCTA {
+  width: 100%;
+  max-width: 400px;
+
+  margin: 22px auto 8px;
+  padding: 16px 12px 4px;
+
+  box-sizing: border-box;
+
+  text-align: center;
+
+  border-top: 1px solid rgba(20, 50, 120, 0.14);
+
+  position: relative;
+  z-index: 20;
+}
+
+
+/* Text above button */
+
+.xyronCTA > p {
+  display: block !important;
+
+  position: static !important;
+
+  width: 100% !important;
+  height: auto !important;
+
+  margin: 0 0 12px !important;
+  padding: 0 !important;
+
+  color: #687080 !important;
+
+  font-size: 12px !important;
+  font-weight: 500 !important;
+
+  line-height: 1.6 !important;
+
+  text-align: center !important;
+
+  transform: none !important;
+}
+
+
+/* =========================================
+   BUTTON
+   ========================================= */
+
+.xyronCTA .xyronButton {
+  all: unset;
+
+  width: 100% !important;
+  min-height: 52px !important;
+
+  box-sizing: border-box !important;
+
+  display: flex !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+
+  flex-direction: row !important;
+
+  gap: 8px !important;
+
+  padding: 10px 16px !important;
+  margin: 0 !important;
+
+  position: relative !important;
+
+  border: 0 !important;
+  outline: none !important;
+
+  border-radius: 15px !important;
+
+  background: linear-gradient(
+    135deg,
+    #123b91 0%,
+    #1c48a3 100%
+  ) !important;
+
+  color: #ffffff !important;
+
+  text-decoration: none !important;
+
+  cursor: pointer;
+
+  box-sizing: border-box !important;
+
+  overflow: hidden !important;
+
+  box-shadow:
+    0 8px 20px rgba(18, 59, 145, 0.25) !important;
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease !important;
+}
+
+
+/* =========================================
+   BUTTON TEXT
+   ========================================= */
+
+.xyronCTA .xyronButton span {
+  all: unset;
+
+  display: block !important;
+
+  position: static !important;
+
+  width: auto !important;
+  height: auto !important;
+
+  max-width: calc(100% - 25px) !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  color: #ffffff !important;
+
+  font-family: inherit !important;
+
+  font-size: 13px !important;
+  font-weight: 700 !important;
+
+  line-height: 1.4 !important;
+
+  text-align: center !important;
+
+  white-space: normal !important;
+
+  word-break: normal !important;
+  overflow-wrap: break-word !important;
+
+  transform: none !important;
+
+  opacity: 1 !important;
+}
+
+
+/* Arrow */
+
+.xyronCTA .xyronButton b {
+  all: unset;
+
+  display: inline-flex !important;
+
+  align-items: center !important;
+  justify-content: center !important;
+
+  flex: 0 0 auto !important;
+
+  width: 20px !important;
+  height: 20px !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  color: #ffffff !important;
+
+  font-size: 17px !important;
+  font-weight: 600 !important;
+
+  line-height: 1 !important;
+
+  transform: none !important;
+}
+
+
+/* Hover */
+
+.xyronCTA .xyronButton:hover {
+  transform: translateY(-2px) !important;
+
+  box-shadow:
+    0 12px 26px rgba(18, 59, 145, 0.30) !important;
+}
+
+
+/* Click */
+
+.xyronCTA .xyronButton:active {
+  transform: scale(0.97) !important;
+}
+
+
+/* =========================================
+   MOBILE
+   ========================================= */
+
+@media (max-width: 480px) {
+
+  .xyronCTA {
+    width: calc(100% - 20px);
+
+    max-width: 390px;
+
+    margin: 20px auto 7px;
+
+    padding: 15px 6px 4px;
+  }
+
+  .xyronCTA > p {
+    margin-bottom: 11px !important;
+
+    font-size: 11px !important;
+
+    line-height: 1.65 !important;
+  }
+
+  .xyronCTA .xyronButton {
+    min-height: 50px !important;
+
+    padding: 10px 12px !important;
+
+    border-radius: 14px !important;
+
+    gap: 7px !important;
+  }
+
+  .xyronCTA .xyronButton span {
+    font-size: 12px !important;
+
+    line-height: 1.35 !important;
+  }
+
+  .xyronCTA .xyronButton b {
+    width: 18px !important;
+    height: 18px !important;
+
+    font-size: 16px !important;
+  }
+}
+
+
+/* =========================================
+   SMALL MOBILE
+   ========================================= */
+
+@media (max-width: 360px) {
+
+  .xyronCTA {
+    width: calc(100% - 14px);
+
+    margin-top: 17px;
+  }
+
+  .xyronCTA > p {
+    font-size: 10.5px !important;
+  }
+
+  .xyronCTA .xyronButton {
+    min-height: 48px !important;
+
+    padding: 9px 10px !important;
+  }
+
+  .xyronCTA .xyronButton span {
+    font-size: 11px !important;
+  }
+
+  .xyronCTA .xyronButton b {
+    font-size: 15px !important;
+  }
+}
