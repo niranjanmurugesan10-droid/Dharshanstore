@@ -21,78 +21,76 @@ function App() {
   // =========================================
   // START EXPERIENCE
   // =========================================
-const startExperience = () => {
-  const cleanName = name.trim();
+  const startExperience = () => {
+    const cleanName = name.trim();
 
-  if (!cleanName) return;
+    if (!cleanName) return;
 
-  setName(cleanName);
-  setStage("countdown");
-  setCount(3);
-  setShowFinal(false);
+    setName(cleanName);
+    setStage("countdown");
+    setCount(3);
+    setShowFinal(false);
 
-  // MUSIC START
-  const audio = audioRef.current;
+    // MUSIC START
+    const audio = audioRef.current;
 
-  if (audio) {
-    audio.pause();
-    audio.currentTime = 0;
-    audio.volume = 1;
+    if (audio) {
+      audio.pause();
+      audio.currentTime = 0;
+      audio.volume = 1;
 
-    audio
-      .play()
-      .then(() => {
-        console.log("🎵 MUSIC PLAYING");
-      })
-      .catch((error) => {
-        console.error("❌ MUSIC ERROR:", error);
+      audio
+        .play()
+        .then(() => {
+          console.log("🎵 MUSIC PLAYING");
+        })
+        .catch((error) => {
+          console.error("❌ MUSIC ERROR:", error);
 
-        // Try again
-        setTimeout(() => {
-          audio.play().catch((err) => {
-            console.error(
-              "❌ SECOND MUSIC ERROR:",
-              err
-            );
-          });
-        }, 300);
-      });
-  }
+          // Try again
+          setTimeout(() => {
+            audio.play().catch((err) => {
+              console.error("❌ SECOND MUSIC ERROR:", err);
+            });
+          }, 300);
+        });
+    }
 
-  // COUNTDOWN
-  setTimeout(() => {
-    setCount(2);
-  }, 900);
+    // COUNTDOWN
+    setTimeout(() => {
+      setCount(2);
+    }, 900);
 
-  setTimeout(() => {
-    setCount(1);
-  }, 1800);
+    setTimeout(() => {
+      setCount(1);
+    }, 1800);
 
-  // REVEAL
-  setTimeout(() => {
-    setStage("reveal");
-  }, 2700);
+    // REVEAL
+    setTimeout(() => {
+      setStage("reveal");
+    }, 2700);
 
-  // NAME
-  setTimeout(() => {
-    setStage("name");
-  }, 3900);
+    // NAME
+    setTimeout(() => {
+      setStage("name");
+    }, 3900);
 
-  // CELEBRATION
-  setTimeout(() => {
-    setStage("celebration");
-  }, 5100);
+    // CELEBRATION
+    setTimeout(() => {
+      setStage("celebration");
+    }, 5100);
 
-  // VOICE
-  setTimeout(() => {
-    speakGreeting(cleanName);
-  }, 6500);
+    // VOICE
+    setTimeout(() => {
+      speakGreeting(cleanName);
+    }, 6500);
 
-  // FINAL
-  setTimeout(() => {
-    setShowFinal(true);
-  }, 12500);
-};
+    // FINAL
+    setTimeout(() => {
+      setShowFinal(true);
+    }, 12500);
+  };
+
   // =========================================
   // MUSIC FADE
   // =========================================
@@ -126,7 +124,7 @@ const startExperience = () => {
 
     const message =
       `அன்பிற்கினிய ${personName} அவர்களுக்கு. ` +
-      `சுயம்பு கல்வி மையத்தின் சார்பாக, ` +
+      `Darshan Store சார்பாக, ` +
       `சுதந்திர தின நல்வாழ்த்துக்கள். ` +
       `வந்தே மாதரம். ஜெய் ஹிந்த்.`;
 
@@ -527,7 +525,7 @@ const startExperience = () => {
     async () => {
       const shareText =
         `${name} அவர்களுக்கு ` +
-        `சுயம்பு கல்வி மையத்தின் ` +
+        `Darshan Store-ன் ` +
         `சுதந்திர தின சிறப்பு வாழ்த்துகள் 🇮🇳`;
 
       if (
@@ -536,7 +534,7 @@ const startExperience = () => {
         try {
           await navigator.share({
             title:
-              "சுயம்பு கல்வி மையம் 🇮🇳",
+              "DARSHAN STORE 🇮🇳",
 
             text: shareText,
 
@@ -633,7 +631,7 @@ const startExperience = () => {
           <div className="introContent">
 
             <p className="centerName">
-              சுயம்பு கல்வி மையம்
+              DARSHAN STORE
             </p>
 
             <div className="goldLine" />
@@ -910,7 +908,7 @@ const startExperience = () => {
 
             <div>
               <strong>
-                சுயம்பு கல்வி மையம்
+                DARSHAN STORE
               </strong>
 
               <small>
@@ -956,7 +954,7 @@ const startExperience = () => {
 
               <img
                 src={poster}
-                alt="சுயம்பு கல்வி மையம்"
+                alt="DARSHAN STORE"
               />
 
               <div className="posterBottomGlow" />
@@ -984,7 +982,7 @@ const startExperience = () => {
               </strong>
 
               <span>
-                சுயம்பு கல்வி மையம்
+                DARSHAN STORE
               </span>
 
             </div>
@@ -1013,7 +1011,7 @@ const startExperience = () => {
               </div>
 
               <p>
-                சுயம்பு கல்வி மையத்தின்
+                DARSHAN STORE-ன்
                 சார்பாக
               </p>
 
@@ -1067,23 +1065,30 @@ const startExperience = () => {
 
                 வாழ்த்தைப் பகிருங்கள்
               </button>
-<div className="xyronCTA">
-  <p>
-    உங்களுக்கும் இதுபோல் ஒரு
-    <br />
-    wishes website வேண்டுமா?
-  </p>
 
-  <a
-    href="https://xron-web-tech.vercel.app/"
-    target="_blank"
-    rel="noopener noreferrer"
-    className="xyronButton"
-  >
-    <span>உங்கள் website-ஐ உருவாக்குங்கள்</span>
-    <b>↗</b>
-  </a>
-</div>
+              <div className="xyronCTA">
+                <p>
+                  உங்களுக்கும் இதுபோல் ஒரு
+                  <br />
+                  wishes website வேண்டுமா?
+                </p>
+
+                <a
+                  href="https://xron-web-tech.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="xyronButton"
+                >
+                  <span>
+                    உங்கள் website-ஐ உருவாக்குங்கள்
+                  </span>
+
+                  <b>
+                    ↗
+                  </b>
+                </a>
+              </div>
+
             </div>
           )}
 

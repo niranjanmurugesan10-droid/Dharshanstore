@@ -16,7 +16,7 @@ body,
 body {
   font-family: "Noto Sans Tamil", sans-serif;
   overflow-x: hidden;
-  background: #ffffff;
+  background: #fffaf0;
 }
 
 button,
@@ -28,26 +28,30 @@ button {
   -webkit-tap-highlight-color: transparent;
 }
 
+/* =====================================
+   MAIN — PREMIUM GROCERY THEME
+===================================== */
+
 .app {
   position: relative;
   width: 100%;
   min-height: 100svh;
   overflow: hidden;
 
-  color: #10275f;
+  color: #24452d;
 
   background:
     radial-gradient(
       circle at 10% 5%,
-      rgba(255, 153, 51, 0.22),
+      rgba(242, 166, 61, 0.18),
       transparent 25%
     ),
     radial-gradient(
       circle at 90% 95%,
-      rgba(19, 136, 8, 0.18),
+      rgba(54, 110, 64, 0.16),
       transparent 30%
     ),
-    #fff;
+    #fffaf0;
 }
 
 /* =====================================
@@ -92,7 +96,7 @@ button {
 
   border-radius: 50%;
 
-  background: #ff9933;
+  background: #e3a43b;
 
   opacity: 0.55;
 
@@ -103,11 +107,11 @@ button {
 }
 
 .particle:nth-child(3n) {
-  background: #138808;
+  background: #3d7548;
 }
 
 .particle:nth-child(5n) {
-  background: #123488;
+  background: #315b3a;
 }
 
 @keyframes particleFall {
@@ -153,18 +157,18 @@ button {
   background:
     radial-gradient(
       circle at 15% 10%,
-      rgba(255, 153, 51, 0.25),
+      rgba(242, 166, 61, 0.20),
       transparent 30%
     ),
     radial-gradient(
       circle at 85% 90%,
-      rgba(19, 136, 8, 0.18),
+      rgba(61, 117, 72, 0.14),
       transparent 30%
     ),
     linear-gradient(
       180deg,
-      #fffdf9,
-      #fff
+      #fffdf7,
+      #fffaf0
     );
 }
 
@@ -195,7 +199,7 @@ button {
     linear-gradient(
       90deg,
       transparent,
-      #142e7d
+      #315b3a
     );
 }
 
@@ -203,13 +207,13 @@ button {
   background:
     linear-gradient(
       90deg,
-      #142e7d,
+      #315b3a,
       transparent
     );
 }
 
 .chakraSmall {
-  color: #142e7d;
+  color: #315b3a;
 
   font-size: 28px;
 
@@ -289,7 +293,7 @@ button {
 }
 
 .centerName {
-  color: #152f80;
+  color: #315b3a;
 
   font-size: 14px;
 
@@ -313,14 +317,14 @@ button {
   background:
     linear-gradient(
       90deg,
-      #ff9933,
-      #123488,
-      #138808
+      #e3a43b,
+      #315b3a,
+      #6b8e4e
     );
 }
 
 .eyebrow {
-  color: #8b909c;
+  color: #8b806f;
 
   font-size: 13px;
 
@@ -330,7 +334,7 @@ button {
 .introContent h1 {
   margin-top: 10px;
 
-  color: #112e80;
+  color: #315b3a;
 
   font-size:
     clamp(
@@ -350,9 +354,9 @@ button {
   background:
     linear-gradient(
       90deg,
-      #df6500,
-      #b94000,
-      #138808
+      #c88621,
+      #a96816,
+      #3d7548
     );
 
   -webkit-background-clip: text;
@@ -363,12 +367,16 @@ button {
 .introDescription {
   margin-top: 18px;
 
-  color: #687080;
+  color: #746f64;
 
   font-size: 14px;
 
   line-height: 1.9;
 }
+
+/* =====================================
+   NAME CARD
+===================================== */
 
 .nameCard {
   width: 100%;
@@ -384,18 +392,18 @@ button {
 
   border:
     1px solid
-    rgba(18, 45, 131, 0.1);
+    rgba(49, 91, 58, 0.12);
 
   border-radius: 26px;
 
   background:
-    rgba(255, 255, 255, 0.8);
+    rgba(255, 253, 247, 0.88);
 
   box-shadow:
     0
     25px
     70px
-    rgba(20, 40, 100, 0.1);
+    rgba(67, 57, 35, 0.10);
 
   backdrop-filter:
     blur(20px);
@@ -410,7 +418,7 @@ button {
 
   margin-bottom: 8px;
 
-  color: #6d7482;
+  color: #756f63;
 
   font-size: 12px;
 
@@ -425,7 +433,7 @@ button {
   border:
     1px
     solid
-    #e1e4eb;
+    #e4dccd;
 
   border-radius: 15px;
 
@@ -433,9 +441,9 @@ button {
 
   padding: 0 17px;
 
-  background: #fff;
+  background: #fffefb;
 
-  color: #162653;
+  color: #29452f;
 
   font-size: 16px;
 
@@ -443,14 +451,14 @@ button {
 }
 
 .nameCard input:focus {
-  border-color: #163487;
+  border-color: #3d7548;
 
   box-shadow:
     0
     0
     0
     4px
-    rgba(22, 52, 135, 0.08);
+    rgba(61, 117, 72, 0.09);
 }
 
 .nameCard button {
@@ -469,10 +477,10 @@ button {
   background:
     linear-gradient(
       90deg,
-      #e96d00 0%,
-      #e96d00 31%,
-      #123488 52%,
-      #138808 100%
+      #d9962d 0%,
+      #c98b25 31%,
+      #315b3a 52%,
+      #3d7548 100%
     );
 
   font-weight: 800;
@@ -491,7 +499,7 @@ button {
     0
     15px
     30px
-    rgba(18, 52, 136, 0.2);
+    rgba(49, 91, 58, 0.18);
 
   transition: 0.3s;
 }
@@ -519,7 +527,7 @@ button {
 .bottomHint {
   margin-top: 17px;
 
-  color: #89909d;
+  color: #91897b;
 
   font-size: 10px;
 }
@@ -554,19 +562,19 @@ button {
 .waveOrange {
   top: 0;
 
-  background: #ff9933;
+  background: #e3a43b;
 }
 
 .waveWhite {
   top: 24px;
 
-  background: #fff;
+  background: #fffaf0;
 }
 
 .waveGreen {
   top: 48px;
 
-  background: #138808;
+  background: #3d7548;
 }
 
 /* =====================================
@@ -589,9 +597,9 @@ button {
   background:
     radial-gradient(
       circle,
-      #fff,
-      #fff8ee 45%,
-      #eff9ee
+      #fffef9,
+      #fff7e9 45%,
+      #eef5ed
     );
 }
 
@@ -604,7 +612,7 @@ button {
   border-radius: 50%;
 
   background:
-    rgba(255, 153, 51, 0.25);
+    rgba(227, 164, 59, 0.22);
 
   filter:
     blur(90px);
@@ -627,7 +635,7 @@ button {
 .countdownChakra {
   position: absolute;
 
-  color: #123488;
+  color: #315b3a;
 
   font-size: 180px;
 
@@ -637,7 +645,7 @@ button {
     linear
     infinite;
 
-  opacity: 0.12;
+  opacity: 0.10;
 }
 
 .countdownScreen p {
@@ -645,7 +653,7 @@ button {
 
   top: 28%;
 
-  color: #6e7481;
+  color: #827a6d;
 
   font-size: 13px;
 }
@@ -655,7 +663,7 @@ button {
 
   z-index: 5;
 
-  color: #123488;
+  color: #315b3a;
 
   font-size:
     clamp(
@@ -704,7 +712,7 @@ button {
   height: 3px;
 
   background:
-    rgba(18, 52, 136, 0.1);
+    rgba(49, 91, 58, 0.10);
 
   overflow: hidden;
 }
@@ -719,9 +727,9 @@ button {
   background:
     linear-gradient(
       90deg,
-      #ff9933,
-      #123488,
-      #138808
+      #e3a43b,
+      #315b3a,
+      #3d7548
     );
 
   animation:
@@ -763,7 +771,7 @@ button {
 
   overflow: hidden;
 
-  background: #fff;
+  background: #fffaf0;
 }
 
 .revealLight {
@@ -783,7 +791,7 @@ button {
   left: -100px;
 
   background:
-    rgba(255, 153, 51, 0.35);
+    rgba(227, 164, 59, 0.28);
 }
 
 .revealLight.green {
@@ -791,7 +799,7 @@ button {
   bottom: -100px;
 
   background:
-    rgba(19, 136, 8, 0.25);
+    rgba(61, 117, 72, 0.20);
 }
 
 .massiveChakra {
@@ -799,7 +807,7 @@ button {
 
   z-index: 5;
 
-  color: #123488;
+  color: #315b3a;
 
   font-size: 150px;
 
@@ -843,7 +851,7 @@ button {
   top: 22%;
 
   background:
-    rgba(255, 153, 51, 0.75);
+    rgba(227, 164, 59, 0.62);
 
   animation:
     sweep
@@ -857,7 +865,7 @@ button {
   bottom: 22%;
 
   background:
-    rgba(19, 136, 8, 0.7);
+    rgba(61, 117, 72, 0.58);
 
   animation:
     sweep
@@ -888,7 +896,7 @@ button {
 
   margin-top: 25px;
 
-  color: #747b87;
+  color: #817a6e;
 
   font-size: 14px;
 }
@@ -898,7 +906,7 @@ button {
 
   z-index: 5;
 
-  color: #123488;
+  color: #315b3a;
 
   font-size: 40px;
 
@@ -928,8 +936,8 @@ button {
     radial-gradient(
       circle,
       white,
-      #fff9ef 55%,
-      #f4fbf3
+      #fff8e9 55%,
+      #eef5ed
     );
 
   animation:
@@ -956,7 +964,7 @@ button {
   height: 350px;
 
   background:
-    rgba(255, 153, 51, 0.2);
+    rgba(227, 164, 59, 0.18);
 
   border-radius: 50%;
 
@@ -969,7 +977,7 @@ button {
 
   z-index: 5;
 
-  color: #777f8d;
+  color: #817a6e;
 
   font-size: 14px;
 }
@@ -981,7 +989,7 @@ button {
 
   margin: 5px 0;
 
-  color: #123488;
+  color: #315b3a;
 
   font-size:
     clamp(
@@ -1039,11 +1047,11 @@ button {
   height: 2px;
 
   background:
-    #123488;
+    #315b3a;
 }
 
 .nameUnderline b {
-  color: #123488;
+  color: #315b3a;
 
   font-size: 22px;
 }
@@ -1075,14 +1083,14 @@ button {
   background:
     radial-gradient(
       circle at 50% 20%,
-      rgba(255,255,255,0.95),
+      rgba(255,255,255,0.96),
       transparent 35%
     ),
     linear-gradient(
       180deg,
-      rgba(255,153,51,0.12),
-      white 40%,
-      rgba(19,136,8,0.1)
+      rgba(227,164,59,0.10),
+      #fffaf0 40%,
+      rgba(61,117,72,0.08)
     );
 
   animation:
@@ -1109,7 +1117,7 @@ button {
 }
 
 /* =====================================
-   🕊️ FLYING DOVES
+   FLYING DOVES
 ===================================== */
 
 .doves {
@@ -1136,7 +1144,7 @@ button {
       0
       5px
       7px
-      rgba(0,0,0,0.12)
+      rgba(50,40,20,0.12)
     );
 
   will-change:
@@ -1384,21 +1392,21 @@ button {
   height: 70px;
 
   background:
-    rgba(40,40,40,0.22);
+    rgba(55,45,30,0.22);
 }
 
 .b1 {
   top: 23%;
   left: 3%;
 
-  background: #ff9933;
+  background: #e3a43b;
 }
 
 .b2 {
   top: 30%;
   right: 4%;
 
-  background: #138808;
+  background: #3d7548;
 
   animation-delay: 1s;
 }
@@ -1407,7 +1415,7 @@ button {
   bottom: 22%;
   left: 5%;
 
-  background: #123488;
+  background: #315b3a;
 
   animation-delay: 1.8s;
 }
@@ -1416,7 +1424,7 @@ button {
   bottom: 30%;
   right: 7%;
 
-  background: #ff9933;
+  background: #d69a32;
 
   animation-delay: 2.5s;
 }
@@ -1428,7 +1436,7 @@ button {
   width: 20px;
   height: 28px;
 
-  background: #138808;
+  background: #4c8055;
 
   animation-delay: 3s;
 }
@@ -1470,14 +1478,14 @@ button {
   top: 8%;
   left: 6%;
 
-  color: #ff9933;
+  color: #d99a32;
 }
 
 .spark2 {
   top: 12%;
   right: 6%;
 
-  color: #138808;
+  color: #3d7548;
 
   animation-delay: 0.5s;
 }
@@ -1486,7 +1494,7 @@ button {
   bottom: 25%;
   right: 3%;
 
-  color: #123488;
+  color: #315b3a;
 
   animation-delay: 1s;
 }
@@ -1495,7 +1503,7 @@ button {
   bottom: 12%;
   left: 4%;
 
-  color: #ff9933;
+  color: #d99a32;
 
   animation-delay: 1.4s;
 }
@@ -1538,7 +1546,7 @@ button {
 .celebrationHeader strong {
   display: block;
 
-  color: #123488;
+  color: #315b3a;
 
   font-size: 13px;
 
@@ -1550,7 +1558,7 @@ button {
 
   margin-top: 2px;
 
-  color: #7a818e;
+  color: #817a6e;
 
   font-size: 9px;
 }
@@ -1600,7 +1608,7 @@ button {
 .personalName span {
   display: block;
 
-  color: #777f8d;
+  color: #817a6e;
 
   font-size: 11px;
 }
@@ -1622,9 +1630,9 @@ button {
   background:
     linear-gradient(
       90deg,
-      #dd6200,
-      #123488,
-      #138808
+      #c88621,
+      #315b3a,
+      #3d7548
     );
 
   -webkit-background-clip: text;
@@ -1697,9 +1705,9 @@ button {
   background:
     linear-gradient(
       135deg,
-      rgba(255,153,51,0.55),
-      rgba(18,52,136,0.35),
-      rgba(19,136,8,0.5)
+      rgba(227,164,59,0.42),
+      rgba(49,91,58,0.28),
+      rgba(61,117,72,0.38)
     );
 
   filter:
@@ -1715,19 +1723,19 @@ button {
 
   border-radius: 9px;
 
-  background: white;
+  background: #fffaf0;
 
   box-shadow:
     0
     35px
     80px
-    rgba(0,0,0,0.22),
+    rgba(55,45,30,0.20),
 
     0
     0
     0
     4px
-    rgba(255,255,255,0.9);
+    rgba(255,253,247,0.95);
 }
 
 .posterContainer img {
@@ -1752,7 +1760,7 @@ button {
   background:
     linear-gradient(
       180deg,
-      rgba(255,153,51,0.25),
+      rgba(227,164,59,0.20),
       transparent
     );
 
@@ -1773,7 +1781,7 @@ button {
   background:
     linear-gradient(
       0deg,
-      rgba(19,136,8,0.22),
+      rgba(61,117,72,0.18),
       transparent
     );
 
@@ -1814,18 +1822,18 @@ button {
 
   border:
     1px solid
-    rgba(18,52,136,0.1);
+    rgba(49,91,58,0.10);
 
   border-radius: 19px;
 
   background:
-    rgba(255,255,255,0.82);
+    rgba(255,253,247,0.86);
 
   box-shadow:
     0
     15px
     40px
-    rgba(0,0,0,0.08);
+    rgba(55,45,30,0.08);
 
   backdrop-filter:
     blur(18px);
@@ -1845,13 +1853,13 @@ button {
   border-radius: 50%;
 
   background:
-    rgba(18,52,136,0.08);
+    rgba(49,91,58,0.08);
 }
 
 .voiceText strong {
   display: block;
 
-  color: #162653;
+  color: #29452f;
 
   font-size: 11px;
 }
@@ -1861,7 +1869,7 @@ button {
 
   margin-top: 2px;
 
-  color: #8a909c;
+  color: #91897b;
 
   font-size: 9px;
 }
@@ -1883,7 +1891,7 @@ button {
 
   border-radius: 5px;
 
-  background: #123488;
+  background: #315b3a;
 
   animation:
     bars
@@ -1943,16 +1951,16 @@ button {
 
   border:
     1px solid
-    rgba(18,52,136,0.1);
+    rgba(49,91,58,0.10);
 
   background:
-    rgba(255,255,255,0.92);
+    rgba(255,253,247,0.94);
 
   box-shadow:
     0
     30px
     80px
-    rgba(0,0,0,0.13);
+    rgba(55,45,30,0.12);
 
   backdrop-filter:
     blur(25px);
@@ -1987,7 +1995,7 @@ button {
 }
 
 .finalChakra {
-  color: #123488;
+  color: #315b3a;
 
   font-size: 34px;
 
@@ -2001,7 +2009,7 @@ button {
 .finalCard > p:first-of-type {
   margin-top: 10px;
 
-  color: #737b89;
+  color: #817a6e;
 
   font-size: 11px;
 }
@@ -2009,7 +2017,7 @@ button {
 .finalCard h1 {
   margin-top: 10px;
 
-  color: #123488;
+  color: #315b3a;
 
   font-size: 31px;
 
@@ -2020,9 +2028,9 @@ button {
   background:
     linear-gradient(
       90deg,
-      #df6500,
-      #123488,
-      #138808
+      #c88621,
+      #315b3a,
+      #3d7548
     );
 
   -webkit-background-clip: text;
@@ -2043,7 +2051,7 @@ button {
 
   gap: 12px;
 
-  color: #123488;
+  color: #315b3a;
 }
 
 .finalDivider span {
@@ -2055,7 +2063,7 @@ button {
     linear-gradient(
       90deg,
       transparent,
-      #123488
+      #315b3a
     );
 }
 
@@ -2063,7 +2071,7 @@ button {
   background:
     linear-gradient(
       90deg,
-      #123488,
+      #315b3a,
       transparent
     );
 }
@@ -2081,17 +2089,17 @@ button {
 }
 
 .patrioticWords strong {
-  color: #df6500;
+  color: #c88621;
 }
 
 .patrioticWords b {
-  color: #138808;
+  color: #3d7548;
 }
 
 .shareText {
   margin-top: 20px;
 
-  color: #747b87;
+  color: #817a6e;
 
   font-size: 11px;
 
@@ -2111,7 +2119,7 @@ button {
 
   border-radius: 16px;
 
-  background: #123488;
+  background: #315b3a;
 
   color: white;
 
@@ -2125,7 +2133,7 @@ button {
     0
     15px
     35px
-    rgba(18,52,136,0.25);
+    rgba(49,91,58,0.22);
 
   transition: 0.3s;
 }
@@ -2255,9 +2263,10 @@ button {
       );
   }
 }
+
 /* =========================================
-   XYRON CTA — ISOLATED RESPONSIVE STYLE
-   ========================================= */
+   XYRON CTA
+========================================= */
 
 .xyronCTA {
   width: 100%;
@@ -2270,14 +2279,14 @@ button {
 
   text-align: center;
 
-  border-top: 1px solid rgba(20, 50, 120, 0.14);
+  border-top:
+    1px solid
+    rgba(49, 91, 58, 0.14);
 
   position: relative;
+
   z-index: 20;
 }
-
-
-/* Text above button */
 
 .xyronCTA > p {
   display: block !important;
@@ -2290,7 +2299,7 @@ button {
   margin: 0 0 12px !important;
   padding: 0 !important;
 
-  color: #687080 !important;
+  color: #746f64 !important;
 
   font-size: 12px !important;
   font-weight: 500 !important;
@@ -2302,10 +2311,9 @@ button {
   transform: none !important;
 }
 
-
 /* =========================================
-   BUTTON
-   ========================================= */
+   XYRON BUTTON
+========================================= */
 
 .xyronCTA .xyronButton {
   all: unset;
@@ -2334,11 +2342,12 @@ button {
 
   border-radius: 15px !important;
 
-  background: linear-gradient(
-    135deg,
-    #123b91 0%,
-    #1c48a3 100%
-  ) !important;
+  background:
+    linear-gradient(
+      135deg,
+      #315b3a 0%,
+      #426f49 100%
+    ) !important;
 
   color: #ffffff !important;
 
@@ -2346,22 +2355,22 @@ button {
 
   cursor: pointer;
 
-  box-sizing: border-box !important;
-
   overflow: hidden !important;
 
   box-shadow:
-    0 8px 20px rgba(18, 59, 145, 0.25) !important;
+    0
+    8px
+    20px
+    rgba(49,91,58,0.24) !important;
 
   transition:
     transform 0.2s ease,
     box-shadow 0.2s ease !important;
 }
 
-
 /* =========================================
    BUTTON TEXT
-   ========================================= */
+========================================= */
 
 .xyronCTA .xyronButton span {
   all: unset;
@@ -2392,6 +2401,7 @@ button {
   white-space: normal !important;
 
   word-break: normal !important;
+
   overflow-wrap: break-word !important;
 
   transform: none !important;
@@ -2399,8 +2409,9 @@ button {
   opacity: 1 !important;
 }
 
-
-/* Arrow */
+/* =========================================
+   ARROW
+========================================= */
 
 .xyronCTA .xyronButton b {
   all: unset;
@@ -2408,6 +2419,7 @@ button {
   display: inline-flex !important;
 
   align-items: center !important;
+
   justify-content: center !important;
 
   flex: 0 0 auto !important;
@@ -2421,6 +2433,7 @@ button {
   color: #ffffff !important;
 
   font-size: 17px !important;
+
   font-weight: 600 !important;
 
   line-height: 1 !important;
@@ -2428,27 +2441,33 @@ button {
   transform: none !important;
 }
 
-
-/* Hover */
+/* =========================================
+   HOVER
+========================================= */
 
 .xyronCTA .xyronButton:hover {
-  transform: translateY(-2px) !important;
+  transform:
+    translateY(-2px) !important;
 
   box-shadow:
-    0 12px 26px rgba(18, 59, 145, 0.30) !important;
+    0
+    12px
+    26px
+    rgba(49,91,58,0.30) !important;
 }
-
-
-/* Click */
-
-.xyronCTA .xyronButton:active {
-  transform: scale(0.97) !important;
-}
-
 
 /* =========================================
-   MOBILE
-   ========================================= */
+   CLICK
+========================================= */
+
+.xyronCTA .xyronButton:active {
+  transform:
+    scale(0.97) !important;
+}
+
+/* =========================================
+   MOBILE CTA
+========================================= */
 
 @media (max-width: 480px) {
 
@@ -2488,16 +2507,16 @@ button {
 
   .xyronCTA .xyronButton b {
     width: 18px !important;
+
     height: 18px !important;
 
     font-size: 16px !important;
   }
 }
 
-
 /* =========================================
    SMALL MOBILE
-   ========================================= */
+========================================= */
 
 @media (max-width: 360px) {
 
